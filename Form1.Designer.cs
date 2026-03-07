@@ -1,6 +1,6 @@
 ﻿namespace Surname_Section_Lesson3Activity
 {
-    partial class Form1
+    public partial class Form1
     {
         /// <summary>
         /// Required designer variable.
